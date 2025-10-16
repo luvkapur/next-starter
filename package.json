@@ -9,7 +9,7 @@
     "lint": "eslint"
   },
   "dependencies": {
-    "@luvktest/john-deere-design-system.actions.button": "^0.0.1",
+    "@luvktest/john-deere-design-system.actions.button": "0.0.1",
     "next": "15.5.5",
     "react": "19.1.0",
     "react-dom": "19.1.0",
